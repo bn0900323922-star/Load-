@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix 小手机 · AI 角色扮演专属终端",
+  "description": "Load小手机",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
